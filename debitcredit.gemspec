@@ -18,7 +18,7 @@ Gem::Specification.new do |s|
 
   s.required_ruby_version = ">= 3.3.10"
 
-  s.add_dependency "rails", "~> 7.2.0"
+  s.add_dependency "rails", ">= 7.2", "< 8.2"
   s.add_dependency "docile"
 
   s.add_development_dependency "sqlite3"
